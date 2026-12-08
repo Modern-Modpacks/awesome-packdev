@@ -169,6 +169,7 @@ A curated list of mods, apps, and resources simplifying the lives of Minecraft m
 
 - [Draw.io](https://draw.io/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Tool for creating diagrams that also allows for real-time collaboration, very useful for visualizing code.
 - [Figma](https://figma.com/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Web tool that allows you to edit design files and FigJam boards which are perfect for brainstorming.
+- [JarLoc](https://jarloc.vercel.app/) [![foss](icons/misc/foss.png)](## "Free and open-source") [![experimental](icons/misc/experimental.png)](## "Experimental") - Web app in beta for translating Minecraft Java mod language files and FTB Quests text without modifying the original mod files.
 - [Notion](https://www.notion.so/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Closed-source cooperative/individual online text document editor using a custom format with extensive markup features.
 - [Obsidian](https://obsidian.md/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Open-source individual local document editor using the Markdown format for text files and including various visualization features.
 - [Trello](https://trello.com/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Cloud organization-focused app including various productivity tools, mainly a cooperative ToDo board.
