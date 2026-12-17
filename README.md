@@ -156,6 +156,7 @@ A curated list of mods, apps, and resources simplifying the lives of Minecraft m
 #### Packaging
 
 - [AlmostPacked](https://github.com/AlmostReliable/almostpacked/) - Automated git hook developed by the Almost Reliable team allowing for distribution of modpacks.
+- [Ender](https://github.com/fatlard1993/ender-launcher/) - Launcher and pack manager that imports and follows packwiz, Modrinth and CurseForge packs, and publishes its own pack format as a gist, written in JavaScript.
 - [InstanceSync](https://github.com/Vazkii/InstanceSync/) [![unmaintained](icons/misc/unmaintained.png)](## "Unmaintained/abandoned") - Git hook allowing for distribution of modpacks using version control.
 - [Packwiz](https://packwiz.infra.link/) - Automation utility for distributing modpacks across the CurseForge and Modrinth ecosystems, written in Go.
 - [Pakku](https://github.com/juraj-hrivnak/Pakku/) - Multiplatform modpack manager for CurseForge and Modrinth ecosystems, written in Kotlin.
@@ -196,6 +197,7 @@ A curated list of mods, apps, and resources simplifying the lives of Minecraft m
 - [CFLookup](https://cflookup.com/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Webpage allowing you to look up deleted mods in the CurseForge ecosystem by typing in their IDs.
 - [CurseRinth](https://curserinth.kuylar.dev/) [![foss](icons/misc/foss.png)](## "Free and open-source") [![unmaintained](icons/misc/unmaintained.png)](## "Unmaintained/abandoned") [![borked](icons/misc/borked.png)](## "Borked") - Frontend for the CurseRinth api, a CurseForge api mirror that's fully compatable with Modrinth's api.
 - [CurseRinth (Tizu Fork)](https://curserinth-tizu.vercel.app/) [![foss](icons/misc/foss.png)](## "Free and open-source") [![fork](icons/misc/fork.png)](## "Forked") - Forked version of CurseRinth, maintained by [tizu69](https://github.com/tizu69).
+- [Ender Index](https://fatlard1993.github.io/ender-index/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Search for mods and modpacks found where their source lives, showing what each jar's code can reach and where each of a pack's mods comes from.
 - [Entity Icons](https://github.com/Simplexity-Development/Entity-Icons/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Repository that contains 16x16 and 8x8 icons for all vanilla Minecraft mobs.
 - [Jacobsjo's Tools And Projects](https://jacobsjo.eu/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Collection of various web utilities, mainly focused on aiding the development of worldgen datapacks.
 - [KJSPKG Lookup](https://kjspkglookup.modernmodpacks.site/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Simple registry/search website for all packages on KJSPKG.
