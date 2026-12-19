@@ -173,6 +173,7 @@ A curated list of mods, apps, and resources simplifying the lives of Minecraft m
 - [JarLoc](https://jarloc.vercel.app/) [![foss](icons/misc/foss.png)](## "Free and open-source") [![experimental](icons/misc/experimental.png)](## "Experimental") - Web app in beta for translating Minecraft Java mod language files and FTB Quests text without modifying the original mod files.
 - [Notion](https://www.notion.so/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Closed-source cooperative/individual online text document editor using a custom format with extensive markup features.
 - [Obsidian](https://obsidian.md/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Open-source individual local document editor using the Markdown format for text files and including various visualization features.
+- [SeedHost](https://seedhost.org/) [![foss](icons/misc/foss.png)](## "Free and open-source") - Desktop app that imports a `.mrpack` server, installs mods from Modrinth and exports a client pack for players.
 - [Trello](https://trello.com/) [![freeware](icons/misc/freeware.png)](## "Conditionally free") - Cloud organization-focused app including various productivity tools, mainly a cooperative ToDo board.
 
 ## Resources
